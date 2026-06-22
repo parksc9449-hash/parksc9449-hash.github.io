@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parksc9449-hash.github.io/codex-gemma-adsense-blog/sitemap.xml
